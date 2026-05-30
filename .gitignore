@@ -1,0 +1,21 @@
+# 환경 변수 및 인증 정보 (절대 Github에 올리면 안 됨!)
+.env
+credentials.json
+token.json
+
+# 파이썬 캐시
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 가상환경
+venv/
+env/
+.venv/
+
+# 로컬 데이터 (개인 이메일 데이터, 스팸 목록 등)
+data/*.json
+
+# IDE
+.vscode/
+.idea/
